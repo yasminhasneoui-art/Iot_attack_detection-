@@ -1,0 +1,26 @@
+{
+  "best_model": "Random Forest",
+  "features": [
+    "flow_duration",
+    "fwd_pkts_tot",
+    "bwd_pkts_tot",
+    "flow_pkts_per_sec",
+    "flow_pkts_payload.tot",
+    "flow_SYN_flag_count",
+    "flow_ACK_flag_count",
+    "flow_iat.avg"
+  ],
+  "seed": 42,
+  "test_metrics": {
+    "Accuracy": 0.9675,
+    "Exactitude équilibrée": 0.9714,
+    "Précision (attaque)": 0.9245,
+    "Rappel (attaque)": 0.9833,
+    "F1 (attaque)": 0.953,
+    "Précision (normal)": 0.9913,
+    "Rappel (normal)": 0.9595,
+    "F1 (normal)": 0.9751,
+    "F1 macro": 0.9641,
+    "ROC-AUC": 0.9962
+  }
+}
